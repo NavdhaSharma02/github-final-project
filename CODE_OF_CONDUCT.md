@@ -1,4 +1,4 @@
-# Contributor Covenant Code of Conduct
+# CODE_OF_CONDUCT
 
 ## Our Pledge
 
